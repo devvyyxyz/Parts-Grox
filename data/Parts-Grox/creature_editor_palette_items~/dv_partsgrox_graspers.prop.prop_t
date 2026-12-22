@@ -7,4 +7,4 @@ end
 keys palettePagePartItems
 	creature_rigblock~!SA_grob_grasper
 end
-key palettePagePartParentPage ce_page_grasper
+key palettePagePartParentPage creature_editor_palette_pages~!dv_partsgrox_graspers

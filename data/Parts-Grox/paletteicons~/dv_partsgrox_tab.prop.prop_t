@@ -1,0 +1,6 @@
+key paletteSetButtonLayout layouts~!0x98F661C7.layout
+key paletteSetButtonIcon CreaturePartIcons~!SA_grob_helmet.png
+texts paletteSetName
+	"Grox"
+end
+int32 paletteSetSequenceNumber 1025

@@ -1,0 +1,6 @@
+keys palettePalettePages
+	creature_editor_palette_pages~!dv_partsgrox_details
+	creature_editor_palette_pages~!dv_partsgrox_feet
+	creature_editor_palette_pages~!dv_partsgrox_graspers
+	creature_editor_palette_pages~!dv_partsgrox_senses
+end

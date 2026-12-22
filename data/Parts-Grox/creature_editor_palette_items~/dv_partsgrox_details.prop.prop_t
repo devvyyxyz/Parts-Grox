@@ -25,4 +25,4 @@ keys palettePagePartItems
 	creature_rigblock~!SA_grob_armband
 	creature_rigblock~!SA_grob_shinpad
 end
-key palettePagePartParentPage ce_page_detail
+key palettePagePartParentPage creature_editor_palette_pages~!dv_partsgrox_details
