@@ -1,0 +1,10 @@
+int32s palettePagePartItemColumns
+	0
+end
+int32s palettePagePartItemRows
+	0
+end
+keys palettePagePartItems
+	creature_rigblock~!ce_sense_eye_grob
+end
+key palettePagePartParentPage ce_page_sense

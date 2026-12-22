@@ -1,0 +1,28 @@
+int32s palettePagePartItemColumns
+	0
+	0
+	0
+	0
+	0
+	0
+	0
+end
+int32s palettePagePartItemRows
+	0
+	1
+	2
+	3
+	4
+	5
+	6
+end
+keys palettePagePartItems
+	creature_rigblock~!SA_grob_helmet
+	creature_rigblock~!SA_grob_eyepiece
+	creature_rigblock~!SA_grob_vest
+	creature_rigblock~!SA_grob_collar
+	creature_rigblock~!SA_grob_shoulderPiece
+	creature_rigblock~!SA_grob_armband
+	creature_rigblock~!SA_grob_shinpad
+end
+key palettePagePartParentPage ce_page_detail
