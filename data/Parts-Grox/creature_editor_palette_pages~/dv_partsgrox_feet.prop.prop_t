@@ -4,5 +4,5 @@ key paletteCategoryIcon editors_creature~!ce-part-feet.png
 float palettePageItemMaxPercentageHeight 0.1
 float palettePageItemPercentageWidth 0.18
 key palettePageParentCategory creature_editor_palette_categories~!ce_category_feet
-uint32 palettePageSequenceNumber 100
+uint32 palettePageSequenceNumber 101
 int32 palettePageSetId hash(dv_partsgrox_tab)
