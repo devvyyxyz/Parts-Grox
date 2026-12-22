@@ -1,4 +1,4 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<mod description="Adds Grox parts to the Creature Creator in a separate pack tab (requires Universal Property Enhancer)." displayName="Parts-Grox" dllsBuild="$SPOREMOD_DLLS_BUILD" hasCustomInstaller="false" installerSystemVersion="1.0.1.2" isExperimental="$SPOREMOD_EXPERIMENTAL" unique="Parts-Grox">
+<mod description="Adds Grox parts to the Creature Creator in a separate pack tab (requires Universal Property Enhancer)." displayName="Parts: Grox" dllsBuild="$SPOREMOD_DLLS_BUILD" hasCustomInstaller="false" installerSystemVersion="1.0.1.2" isExperimental="$SPOREMOD_EXPERIMENTAL" unique="Parts-Grox">
   <prerequisite game="GalacticAdventures">Parts-Grox.package</prerequisite>
 </mod>
